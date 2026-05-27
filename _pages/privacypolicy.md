@@ -8,15 +8,15 @@ include_in_header: false
 
 Last Updated: April 18, 2026
 
-This Privacy Policy applies to the StarShort services, including the StarShort application, website, software and related services ("StarShort" or "Platform"). StarShort is provided by STARZ STUDIO LLC ("we" or "us").
+This Privacy Policy applies to the SkyShort services, including the SkyShort application, website, software and related services ("SkyShort" or "Platform"). SkyShort is provided by STARZ STUDIO LLC ("we" or "us").
 
 We recognize that your privacy is very important, and we are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, share, process and store your personal information in connection with our services, and describes your choices regarding the use, access, and correction of your personal data. This Privacy Policy applies globally, with jurisdiction-specific provisions detailed in the Supplemental Terms – Jurisdiction-Specific section.
 
 This Privacy Policy applies only to the data collection and processing activities conducted on this application and does not apply to any data collection or processing activities carried out by third-party websites, applications, or service providers. We encourage you to review their privacy policies to understand how they handle your personal information.
 
-IF YOU DO NOT AGREE WITH THIS PRIVACY POLICY, PLEASE DO NOT USE STARSHORT.
+IF YOU DO NOT AGREE WITH THIS PRIVACY POLICY, PLEASE DO NOT USE SKYSHORT.
 
-THIS PRIVACY POLICY IS IMPORTANT, AND WE HOPE THAT YOU WILL TAKE THE TIME TO READ IT CAREFULLY BEFORE YOU USE STARSHORT.
+THIS PRIVACY POLICY IS IMPORTANT, AND WE HOPE THAT YOU WILL TAKE THE TIME TO READ IT CAREFULLY BEFORE YOU USE SKYSHORT.
 
 This Privacy Policy covers the following topics:
 
@@ -40,17 +40,17 @@ We may collect the following information about you:
 
 1.1 Information You Provide
 
-Information you provide when contacting us. To access customer service on StarShort, you may provide us with your contact information (email address), and text/picture/video information relating to your request. Your user ID and relevant problem description are needed to better resolve your problem. We may also collect information in correspondence you send to us, including when you contact us for complaints, support, or feedback.
+Information you provide when contacting us. To access customer service on SkyShort, you may provide us with your contact information (email address), and text/picture/video information relating to your request. Your user ID and relevant problem description are needed to better resolve your problem. We may also collect information in correspondence you send to us, including when you contact us for complaints, support, or feedback.
 
-Account Registration and Login Information. Where you choose to register for or log in to StarShort using your email address or mobile phone number in supported regions, we may collect your email address, mobile phone number and related verification information for the purposes of account registration, identity verification, login authentication, account security, and compliance with applicable laws and regulations.
+Account Registration and Login Information. Where you choose to register for or log in to SkyShort using your email address or mobile phone number in supported regions, we may collect your email address, mobile phone number and related verification information for the purposes of account registration, identity verification, login authentication, account security, and compliance with applicable laws and regulations.
 
 1.2 Automatically Collected Information
 
-When you access and use StarShort, we will automatically collect your information:
+When you access and use SkyShort, we will automatically collect your information:
 
-Usage Information. We will collect information regarding your interaction with StarShort, including your records on clicking, following, searching, browsing, and transaction history. We collect such information to analyze your preferences and infer your interests for the purpose of personalizing content recommendations.
+Usage Information. We will collect information regarding your interaction with SkyShort, including your records on clicking, following, searching, browsing, and transaction history. We collect such information to analyze your preferences and infer your interests for the purpose of personalizing content recommendations.
 
-Device Information. We may collect certain information about the device you use to access StarShort, such as the device ID or other unique identifiers; device and software characteristics (such as type and configuration), system language, referring URL, IP address, browser information, and standard web server log data; Identifier for Advertising ("IDFA", iOS devices only), so as to identify your device, safeguard the security of services and optimize your browsing experience.
+Device Information. We may collect certain information about the device you use to access SkyShort, such as the device ID or other unique identifiers; device and software characteristics (such as type and configuration), system language, referring URL, IP address, browser information, and standard web server log data; Identifier for Advertising ("IDFA", iOS devices only), so as to identify your device, safeguard the security of services and optimize your browsing experience.
 
 Local Storage. We may collect and store information, including your personal information locally on your device using mechanisms such as application data caches.
 
@@ -60,7 +60,7 @@ Cookies. Cookies are text files placed on your device to collect standard Intern
 
 We may receive the information described in this Privacy Policy from other sources such as:
 
-Third-party Account Information. You can register to use StarShort with third-party social network account details (Facebook or Google) and an Apple account. If you log in to StarShort with a third-party account, we will obtain your account information from such platform, including your nickname, profile picture and email address, so as to create or log in to your StarShort account, provide services enjoyed by logged-in users, protect your account and prevent security risks.
+Third-party Account Information. You can register to use SkyShort with third-party social network account details (Facebook or Google) and an Apple account. If you log in to SkyShort with a third-party account, we will obtain your account information from such platform, including your nickname, profile picture and email address, so as to create or log in to your SkyShort account, provide services enjoyed by logged-in users, protect your account and prevent security risks.
 
 Information received from others. We may receive information about you from others, including where you are included or mentioned in a complaint, appeal, request or feedback submitted to us, or if your contact information is provided to us.
 
@@ -79,29 +79,29 @@ To create your account and profile.
 
 2.2 Communications
 
-To communicate with you about your use of StarShort, product announcements, and software updates, as well as respond to your requests for assistance.
+To communicate with you about your use of SkyShort, product announcements, and software updates, as well as respond to your requests for assistance.
 
 2.3 Marketing and Advertising
 
 To send you marketing information and special offers about our products and services through inbox messages. If you do not want to receive any above-mentioned messages, please contact us via the contact information provided herein.
 
-To deliver advertising, including targeted advertising, to you on StarShort.
+To deliver advertising, including targeted advertising, to you on SkyShort.
 
 To measure the effectiveness of advertising and promotion.
 
-To facilitate sales and purchases within StarShort.
+To facilitate sales and purchases within SkyShort.
 
 2.4 Improvement of Your Experience
 
-To personalize the content you see when you use StarShort. For example, show you content that we think will interest you.
+To personalize the content you see when you use SkyShort. For example, show you content that we think will interest you.
 
 To ensure content is presented in the most effective manner for you and your device.
 
 2.5 Safety, Security and Integrity
 
-To detect and combat abuse, harmful activity, fraud, misuse, spam, and illegal activity on StarShort.
+To detect and combat abuse, harmful activity, fraud, misuse, spam, and illegal activity on SkyShort.
 
-To monitor and prevent security risks or technical issues, protect your account and system security and improve the security and reliability of StarShort Services.
+To monitor and prevent security risks or technical issues, protect your account and system security and improve the security and reliability of SkyShort Services.
 
 2.6 Legal Compliance
 
@@ -111,7 +111,7 @@ To comply with legal or regulatory obligations, including but not limited to res
 
 To train and improve our technology, such as our algorithms.
 
-To develop and analyze statistics on the use of StarShort for the purpose of improving our products and services.
+To develop and analyze statistics on the use of SkyShort for the purpose of improving our products and services.
 
 
 3. How We Share Your Information
@@ -132,7 +132,7 @@ Service providers. We engage other companies to perform services for the purpose
 
 Advertisement partners. We may share certain information with advertising partners for the purpose of advertisement marketing.
 
-Third-party SDK providers. StarShort may contain third-party SDK or other similar applications. The collection and processing of information by such providers follow their own privacy provisions, not this Privacy Policy. We strongly recommend you first read their privacy provisions before using any third-party SDK.
+Third-party SDK providers. SkyShort may contain third-party SDK or other similar applications. The collection and processing of information by such providers follow their own privacy provisions, not this Privacy Policy. We strongly recommend you first read their privacy provisions before using any third-party SDK.
 
 3.3 Sharing in the Event of Merger, Sale or Other Business Transactions
 
@@ -196,7 +196,7 @@ You have all the rights under applicable laws and regulations concerning your pe
 
 To submit a request to exercise the above rights, you may contact us via the contact information provided herein and we shall help you upon verification of your identity within the proper period or the period prescribed by the law of your jurisdiction.
 
-You can exercise part of your rights on relevant product pages in StarShort:
+You can exercise part of your rights on relevant product pages in SkyShort:
 
 Access profile information. You may access your personal information including your user ID, nickname, profile photo by clicking "Profile" in the application.
 
@@ -211,9 +211,9 @@ The right to withdraw your consent. You may revoke any permissions you have gran
 
 6. How We Process Minors' Information
 
-StarShort is not directed at children under the age of 13 years old or the minimum age otherwise defined under the applicable laws or regulations of your jurisdiction ("Minimum Age"). Therefore, we do not knowingly collect personal information of anyone under the Minimum Age. If you are under the Minimum Age, please do not use StarShort and do not send your personal information to us. If you believe we may have any information about children under the Minimum Age, you may contact us via the contact information provided in this Privacy Policy. If we learn that we have collected personal information from children under the Minimum Age, we will promptly take steps to delete such information and terminate the associated account.
+SkyShort is not directed at children under the age of 13 years old or the minimum age otherwise defined under the applicable laws or regulations of your jurisdiction ("Minimum Age"). Therefore, we do not knowingly collect personal information of anyone under the Minimum Age. If you are under the Minimum Age, please do not use SkyShort and do not send your personal information to us. If you believe we may have any information about children under the Minimum Age, you may contact us via the contact information provided in this Privacy Policy. If we learn that we have collected personal information from children under the Minimum Age, we will promptly take steps to delete such information and terminate the associated account.
 
-If you have reached the Minimum Age but are under the age of majority as defined under the applicable laws and regulations, you may only use StarShort through your parent or legal guardian's representation. You shall read this Privacy Policy under the guardianship and guidance of your parent or legal guardians, and submit relevant personal information after the consent of your parent or legal guardian to this Privacy Policy.
+If you have reached the Minimum Age but are under the age of majority as defined under the applicable laws and regulations, you may only use SkyShort through your parent or legal guardian's representation. You shall read this Privacy Policy under the guardianship and guidance of your parent or legal guardians, and submit relevant personal information after the consent of your parent or legal guardian to this Privacy Policy.
 
 
 7. International Transfers

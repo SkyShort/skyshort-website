@@ -4,3 +4,6 @@ _site
 .jekyll-metadata
 .DS_Store
 AAA/
+.firebase/
+firebase-debug.log
+firebase-debug.*.log
